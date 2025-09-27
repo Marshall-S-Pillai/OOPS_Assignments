@@ -2,7 +2,7 @@ package OOPS;
 
 import java.util.Scanner;
 
-public class ArrayArithmetic {
+public class ArrayArithmetic { 
 public static void main(String[] args) {
 int[][] array = {
 {3, 5, 6, 10},
@@ -27,4 +27,5 @@ count++;
 System.out.println("Sum = " + sum);
 System.out.println("Count = " + count);
 }
+
 }
